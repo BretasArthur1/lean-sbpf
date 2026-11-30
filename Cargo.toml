@@ -1,0 +1,9 @@
+[package]
+name = "lean-sbpf-tests"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dev-dependencies]
+mollusk-svm = "0.18"
+solana-instruction = "4.0.0"
